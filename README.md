@@ -1,5 +1,7 @@
 # duatic_dynaarm_description
 
+[![Humble Build Main](https://github.com/Duatic/duatic_dynaarm_description/actions/workflows/build-humble.yml/badge.svg?branch=main)](https://github.com/Duatic/duatic_dynaarm_description/actions/workflows/build-humble.yml) [![Jazzy Build Main](https://github.com/Duatic/duatic_dynaarm_description/actions/workflows/build-jazzy.yml/badge.svg?branch=main)](https://github.com/Duatic/duatic_dynaarm_description/actions/workflows/build-jazzy.yml) [![Kilted Build Main](https://github.com/Duatic/duatic_dynaarm_description/actions/workflows/build-kilted.yml/badge.svg?branch=main)](https://github.com/Duatic/duatic_dynaarm_description/actions/workflows/build-kilted.yml) [![Rolling Build Main](https://github.com/Duatic/duatic_dynaarm_description/actions/workflows/build-rolling.yml/badge.svg?branch=main)](https://github.com/Duatic/duatic_dynaarm_description/actions/workflows/build-rolling.yml)
+
 This repository contains the xacro/urdf description file for the [Duatic DynaArms](https://duatic.com/robotic-arm/). The official ROS2 driver can be found in the [duatic_dynaarm_driver](https://github.com/Duatic/duatic_dynaarm_driver/) repository.
 Please see the DynaArm [documentation](https://docs.duatic.com) for more information.
 
